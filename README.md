@@ -88,3 +88,7 @@ TypeScript end to end · Expo / React Native (iOS first) · Fastify · SQLite ·
 ---
 
 <sub>© Revlens. All rights reserved. Screenshots, artwork and text may not be reused without permission.</sub>
+
+## License
+
+© 2026 Yusha Kuralay. [All rights reserved](LICENSE).
